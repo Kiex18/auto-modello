@@ -1,0 +1,11 @@
+.claude-plugin/types/
+graphify-out/
+.graphify*
+node_modules/
+.DS_Store
+*.jsonl
+*.db
+*.sqlite*
+*.log
+profile*.json
+.env*
